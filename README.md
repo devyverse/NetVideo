@@ -1,14 +1,17 @@
 # NetVideo
-🎯 Objectif du projet
 
-🧩 Stack utilisée
+##🎯 Objectif du projet
 
-🔍 Problèmes rencontrés
+##🧩 Stack utilisée
 
-🛠️ Solutions trouvées
+##🔍 Problèmes rencontrés
 
-🎨 Stylisation (branding, couleurs, émotions)
+##🛠️ Solutions trouvées
 
-📸 Captures d’écran
+##🎨 Stylisation (branding, couleurs, émotions)
 
-🧠 Ce que tu as appris
+##📸 Captures d’écran
+
+##🧠 Ce que tu as appris
+
+
